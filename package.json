@@ -1,0 +1,14 @@
+{
+  "name": "canjuan-gujian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "《残卷孤剑：第一章·残卷试剑》水墨动作肉鸽",
+  "scripts": {
+    "build": "node scripts/build-index.mjs",
+    "bundle": "node scripts/bundle.mjs",
+    "verify": "node scripts/verify.mjs",
+    "test": "node --test tests/core.test.mjs",
+    "check": "node --check src/core.js && node --check src/game.js && node --check server.mjs",
+    "start": "node server.mjs"
+  }
+}
