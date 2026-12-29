@@ -1,0 +1,5 @@
+node_modules/
+screenshots/
+canjuan-gujian-prototype.html
+.DS_Store
+*.log

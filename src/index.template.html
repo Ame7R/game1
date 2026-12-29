@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#05060a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect width='32' height='32' rx='4' fill='%231a0c0c'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-size='20' fill='%23e8dfc8'%3E%E5%A2%A8%3C/text%3E%3C/svg%3E">
+  <title>残卷孤剑：第一章·残卷试剑</title>
+  <style>/*__STYLE__*/</style>
+</head>
+<body>
+  <div id="app">
+    <canvas id="stage" aria-label="残卷孤剑游戏画面"></canvas>
+    <div id="vignette"></div>
+
+    <header id="hud-top">
+      <div id="brand">
+        <span class="brand-seal">墨</span>
+        <div>
+          <div class="brand-main">残卷孤剑</div>
+          <div class="brand-sub">第一章 · 残卷试剑</div>
+        </div>
+      </div>
+      <div id="room-head">
+        <div id="room-name">墨庐</div>
+        <div id="room-sub">残画深处，留白之处</div>
+      </div>
+      <div id="top-buttons">
+        <button id="btn-chain" type="button"><span>招式链</span><kbd>Tab</kbd></button>
+        <button id="btn-compendium" type="button">图鉴</button>
+        <button id="btn-mute" type="button">音效：开</button>
+      </div>
+    </header>
+
+    <div id="hud-left">
+      <div class="hp-label"><span>气血</span><span id="hp-value">100 / 100</span></div>
+      <div class="hp-track"><div id="hp-fill"></div></div>
+      <div class="hud-row">
+        <span class="dew-icon"></span>
+        <span id="dew-value">墨露 0</span>
+        <span id="run-info"></span>
+      </div>
+      <div id="chain-hud"></div>
+    </div>
+
+    <div id="boss-hud" class="hidden">
+      <div class="boss-title"><span id="boss-name">饮墨刀客 · 顾青衣</span><span id="boss-phase">第一阶段</span></div>
+      <div class="boss-track"><div id="boss-fill"></div><div class="boss-mark"></div></div>
+    </div>
+
+    <div id="room-banner" class="hidden">
+      <div class="rb-name"></div>
+      <div class="rb-sub"></div>
+      <div class="rb-line"></div>
+    </div>
+
+    <div id="banner-layer"></div>
+
+    <div id="parry-bubble" class="hidden">
+      <img id="parry-bubble-img" src="./assets/boss.jpg" alt="饮墨刀客顾青衣">
+      <div>
+        <div class="pb-name">饮墨刀客 · 顾青衣</div>
+        <div id="parry-bubble-text"></div>
+      </div>
+    </div>
+
+    <div id="toast-layer"></div>
+
+    <div id="controls-hint"></div>
+
+    <div id="tutorial-goal" class="hidden"></div>
+    <button id="btn-skip-tutorial" class="hidden" type="button">直接出画</button>
+
+    <div id="dialogue-layer" class="hidden" role="dialog" aria-modal="true">
+      <div class="dlg-vignette"></div>
+      <div class="dlg-portraits">
+        <div class="dlg-portrait left" id="dlg-portrait-left">
+          <div class="dlg-frame">
+            <img id="dlg-img-left" src="./assets/hero.jpg" alt="主角江照野水墨立绘">
+            <div class="dlg-avatar hidden" id="dlg-avatar-left"></div>
+          </div>
+          <div class="dlg-portrait-name" id="dlg-name-left">江照野</div>
+        </div>
+        <div class="dlg-portrait right hidden" id="dlg-portrait-right">
+          <div class="dlg-frame">
+            <img id="dlg-img-right" src="./assets/boss.jpg" alt="饮墨刀客顾青衣水墨立绘">
+            <div class="dlg-avatar hidden" id="dlg-avatar-right"></div>
+          </div>
+          <div class="dlg-portrait-name" id="dlg-name-right">饮墨刀客 · 顾青衣</div>
+        </div>
+      </div>
+      <div class="dlg-box">
+        <div class="dlg-kicker" id="dlg-title"></div>
+        <div class="dlg-speaker" id="dlg-speaker"></div>
+        <div class="dlg-text" id="dlg-text"></div>
+        <div class="dlg-foot">
+          <span class="dlg-progress" id="dlg-progress"></span>
+          <span class="dlg-hint">空格 / 点击继续</span>
+          <button class="ink-btn small" id="dlg-skip" type="button">跳过</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-layer" class="hidden">
+      <div id="modal-card" class="modal-card"></div>
+    </div>
+
+    <div id="loading"><span>墨迹未干……</span></div>
+  </div>
+
+  <script id="story-inline" type="application/json">/*__STORY_JSON__*/</script>
+  <script id="tutorial-inline" type="application/json">/*__TUTORIAL_JSON__*/</script>
+  <script>window.__INK_ASSETS__ = /*__ASSETS_JSON__*/;</script>
+  <script src="./src/core.js"></script>
+  <script>/*__CORE_FALLBACK__*/</script>
+  <script>window.__INK_BUNDLED__ = false;</script>
+  <script>/*__GAME_JS__*/</script>
+</body>
+</html>

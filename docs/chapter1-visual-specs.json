@@ -1,0 +1,89 @@
+{
+  "project": "墨刃 · 残卷孤剑（第一章《残卷试剑》）",
+  "artDirection": {
+    "overallStyle": "冷峻锐利的高对比水墨武侠风格（接近《黄天逆途》的肃杀锐度 + 宣纸飞白质感），主色调为松烟黑、宣纸灰白、冷青，关键视觉锚点仅用朱砂红与破刃金光点睛。",
+    "arenaSpec": {
+      "aspectRatio": "16:9",
+      "camera": "俯视角 2.5D 战斗场地（top-down / isometric 45-degree arena），中央留出宽阔、清晰、无杂物遮挡的平坦可走动区域，四角与边缘承担景深、建筑与氛围叙事。",
+      "readabilityRule": "地面明度保持中灰偏淡，确保黑色墨卒、主角刀光、红圈预警与金光破刃窗一眼看清。"
+    },
+    "portraitSpec": {
+      "aspectRatio": "3:4",
+      "framing": "半身水墨肖像（chest-up / waist-up），人物轮廓用干笔飞白收边，背景为极简留白宣纸与淡墨晕染，方便直接嵌进对白框。"
+    }
+  },
+  "arenas": [
+    {
+      "id": "hub_ink_hut",
+      "name": "墨庐（据点）",
+      "narrativeMood": "画卷留白处的避风港，残卷未干、旧忆沉睡，安静却带一丝悬而未决的紧绷。",
+      "keyElements": "半卷宣纸铺成的木台、一盏暖黄孤灯、悬空的装裱画轴与残墨砚台、右侧插满无名断剑的旧剑架，四周边缘淡入空白宣纸与飘散的细墨屑。",
+      "colorAccent": "冷灰宣纸底 + 孤灯微暖琥珀 + 朱砂印章红",
+      "prompt": "16:9 top-down 2.5D isometric game arena background, traditional Chinese ink-wash painting style with sharp modern dark wuxia aesthetic, 'Ink Hut' safe hub sanctuary at the blank margin of an ancient scroll: a clean wide flat weathered wooden courtyard floor in the center for character movement, left side has a scroll-mounting table with hanging half-painted ink scrolls and a warm amber paper lantern, right side has an old rack of broken swords and a stone inkstone with swirling black ink, edges dissolve into raw rice paper mist and floating ink specks, muted light grey-beige center floor for high gameplay readability, no characters, no text"
+    },
+    {
+      "id": "room1_bamboo_path",
+      "name": "第 1 房 · 竹林外径",
+      "narrativeMood": "初入画卷的寒意与肃杀，风过竹叶如刀，试剑起势之地。",
+      "keyElements": "宽阔青石古道贯通中央、两侧密布劲挺墨竹与散落竹叶、石阶裂纹间渗出淡墨水渍、远角笼罩冷青薄雾与零星朱红落叶。",
+      "colorAccent": "苍翠冷青墨 + 宣纸雾白 + 零星朱砂叶",
+      "prompt": "16:9 top-down 2.5D isometric combat arena background, sharp dark wuxia Chinese ink-wash art style, 'Outer Bamboo Path': wide flat cracked bluestone courtyard path in the center clear of obstacles for top-down action combat, framed on outer edges by tall razor-sharp ink bamboo stalks, swirling cold misty fog, fallen bamboo leaves and subtle crimson petals, high-contrast brushwork with dry-brush flywhite textures, clean medium-light ground for enemy and slash readability, no characters, no text"
+    },
+    {
+      "id": "room2_broken_bridge",
+      "name": "第 2 房 · 断桥雨夜",
+      "narrativeMood": "黑雨倾盆、杀机四伏，连雨水都是画中浓墨，走错一步便坠入无底墨潭。",
+      "keyElements": "宽大残破的青石古桥平台横跨中央、断栏残柱分列边缘、桥面被黑雨冲刷出湿润反光与晕开墨洼、桥下是翻涌的深黑墨江，桥头一盏摇曳的残破油纸灯笼。",
+      "colorAccent": "冷蓝黑雨夜 + 湿润墨光 + 一点孤灯昏黄",
+      "prompt": "16:9 top-down 2.5D isometric combat arena background, dark atmospheric Chinese ink-wash wuxia style, 'Broken Bridge in Ink Rain': a wide flat ancient weathered stone bridge deck forming a clear rectangular combat arena in the center, broken stone railings along the edges overlooking a swirling abyss of black ink river below, diagonal rain streaks splashing dark ink ripples on wet flagstones, one tattered dimly glowing lantern at a corner pillar, moody slate-blue and charcoal ink palette with readable center floor, no characters, no text"
+    },
+    {
+      "id": "room3_stele_graveyard",
+      "name": "第 3 房 · 残碑剑冢",
+      "narrativeMood": "百剑折腰、旧名蒙尘，踏入此处便直面压迫感与失落记忆的刺痛。",
+      "keyElements": "中央为裂纹纵横的暗石祭台、外围密密麻麻斜插着指向饮墨亭方向的锈蚀断剑、西北角矗立半截沾满青苔的残碑（隐约有旧刻痕）、低空飘着淡赤色剑意灰烬。",
+      "colorAccent": "铁灰玄墨 + 苔绿一点 + 暗朱砂剑意余烬",
+      "prompt": "16:9 top-down 2.5D isometric combat arena background, dramatic dark wuxia Chinese ink-wash style, 'Broken Stele Sword Graveyard': wide open cracked dark stone plaza in the center for intense melee combat, ringed around the perimeter by dozens of ancient broken swords stabbed into the earth leaning toward the top-right, a shattered moss-covered stone stele at the upper-left edge, faint crimson ember motes drifting in cold ink fog, crisp brushstroke silhouettes, readable neutral grey center ground, no characters, no text"
+    },
+    {
+      "id": "room4_ink_pavilion",
+      "name": "第 4 房 · 饮墨亭（Boss 房）",
+      "narrativeMood": "宣纸尽头的终局对决，残酒未凉、刀气森然，既像刑场又像旧友重逢的死局。",
+      "keyElements": "宽阔八角青石亭台居中、四周环绕翻涌的漆黑墨池与朱红残柱、亭角悬着破损素白帷幔随风狂舞、石台中央隐现巨大干笔墨圈与一壶打翻的残酒。",
+      "colorAccent": "漆黑浓墨 + 朱砂红柱 + 苍白宣纸残雾",
+      "prompt": "16:9 top-down 2.5D isometric boss battle arena background, epic high-contrast Chinese ink-wash wuxia art style, 'Ink-Drinker Pavilion': massive wide octagonal stone pavilion platform in the center completely clear for boss combat, surrounded by a churning moat of jet-black liquid ink, four weathered vermilion-red wooden pillars at the far corners with torn white silk curtains whipping in the wind, an overturned ceramic wine jar near the back edge, dramatic moonlight and swirling ink clouds, sharp calligraphic brushwork, clean light-grey stone center for high visual clarity, no characters, no text"
+    }
+  ],
+  "portraits": [
+    {
+      "id": "shen_mounter",
+      "name": "沈老裱",
+      "title": "残画老裱匠",
+      "appearance": "六十岁上下，瘦削驼背但眼神极亮，灰白乱发用一根蘸墨木簪挽起；穿洗得发白的旧青布短褂，袖口挽到小臂，布满陈年黑墨渍与细碎刀疤；右手握一把细长的装裱裁纸刀，左手夹着半卷泛黄残纸。神情冷淡拧巴，眉心紧锁，透着一股看透生死又嘴硬心软的老匠人劲儿。",
+      "colorAccent": "灰白宣纸 + 旧青布 + 袖口浓墨与裁纸刀冷光",
+      "prompt": "3:4 half-body character portrait for a dark wuxia roguelike dialogue box, sharp Chinese ink-wash illustration style like Hades meets modern dark xianxia, Shen Laobiao an elderly male scroll-mounter around 60, lean slightly hunched silhouette, messy silver-grey hair tied with an ink-stained wooden pin, piercing sharp eyes and stubborn frown, wearing a faded ink-splattered slate-blue artisan coat with rolled sleeves showing old scars, holding a slender paper-cutting blade and a rolled yellowed scroll, crisp calligraphic black brushwork with subtle rice-paper background and minimal ink wash, no text"
+    },
+    {
+      "id": "a_yan",
+      "name": "阿砚",
+      "title": "守匣墨童",
+      "appearance": "十三四岁少年模样，眉眼机灵带点促狭的坏笑，束着歪斜的双髻或高马尾，脸颊沾了一抹没擦干净的墨痕；身披略显宽大的玄黑短斗篷，腰间挂着沉甸甸的朱红漆小剑匣和一块缺角松烟墨锭；倚着半截木剑抱臂看热闹，神态轻快毒舌、眼底却隐约泛着非人的淡金墨光。",
+      "colorAccent": "玄黑斗篷 + 朱红小剑匣 + 眼底一点淡金光",
+      "prompt": "3:4 half-body character portrait for a dark wuxia roguelike dialogue box, sharp Chinese ink-wash illustration style, A-Yan a mischievous teenage ink-spirit boy around 14, sharp clever eyes with a playful mocking smirk and faint golden glint, messy high ponytail, a smudge of black ink on his cheek, wearing an oversized charcoal-black short cloak with a small vermilion-lacquered sword box and broken inkstick hanging at his waist, arms crossed leaning slightly forward, dynamic calligraphic dry-brush strokes on clean minimal rice-paper ink-wash background, no text"
+    }
+  ],
+  "combatChainNames": {
+    "parryName": "破刃",
+    "slots": [
+      { "slot": "combo3", "label": "三段收剑" },
+      { "slot": "dash", "label": "踏墨冲刺" },
+      { "slot": "parry", "label": "破刃反击" }
+    ],
+    "inscriptions": [
+      { "id": "sword_wave", "name": "飞鸿裂风", "school": "飞鸿", "desc": "斩出一道穿透青锋剑气" },
+      { "id": "thunder_drop", "name": "破军落雷", "school": "破军", "desc": "招式落点劈下金红惊雷" },
+      { "id": "ink_burst", "name": "蚀骨墨爆", "school": "墨毒", "desc": "引爆周围墨毒并溅射浓墨" },
+      { "id": "shadow_echo", "name": "玄影残身", "school": "玄影", "desc": "留下一道墨影延迟补斩一刀" }
+    ]
+  }
+}
